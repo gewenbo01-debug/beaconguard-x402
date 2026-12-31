@@ -1,0 +1,32 @@
+{
+  "name": "beaconguard-x402",
+  "version": "1.0.0",
+  "description": "Zero-dependency CNAME cloaking, 1x1 stealth beacon PII leak, FingerprintJS2 & Electron/Chromium Cache_Data telemetry auditor via x402 ($0.01 Base USDC), MCP & CLI.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "beaconguard-x402": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "cname-cloaking",
+    "tracking-beacon",
+    "sift-science",
+    "fingerprintjs",
+    "electron-cache",
+    "pii-leak",
+    "privacy-audit",
+    "referrer-policy",
+    "mcp",
+    "x402",
+    "base-usdc"
+  ],
+  "author": "GeWenbo (gewenbo.eth)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
