@@ -1,5 +1,7 @@
 # BeaconGuard x402
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-beaconguard-x402-ed7fcfdf/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-beaconguard-x402-ed7fcfdf)
+
 Zero-dependency CNAME cloaking, 1x1 stealth beacon PII leak, FingerprintJS2 & Electron/Chromium `Cache_Data` telemetry auditor via Base USDC x402 (`$0.01/call`), Streamable HTTP & stdio MCP, and CLI.
 
 - **Live Web & Free Scanner**: [https://beaconguard.psyverse.fun](https://beaconguard.psyverse.fun)
