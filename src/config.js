@@ -229,14 +229,14 @@ export const BEACONGUARD_GUIDES = [
       "Vendor SaaS lock-in keeps critical privacy checks outside developer pull-request pipelines.",
     ],
     rows: [
-      ["Year-1 Software Cost", "$19 one-time MIT kit (or $59 All-125-Kit)", "$21,600+/yr enterprise subscription"],
+      ["Year-1 Software Cost", "$19 one-time MIT kit (or $59 All-126-Kit)", "$21,600+/yr enterprise subscription"],
       ["Technical CNAME & Cache Checks", "Included in deterministic 10-rule engine", "Often excluded from banner-focused plans"],
       ["Per-API Micro-Billing", "$0.01 Base USDC x402 option", "Annual enterprise contract required"],
       ["Source Code Ownership", "100% MIT licensed Node.js modules", "Closed proprietary SaaS"],
     ],
     faqs: [
       { q: "How much can a startup save in Year 1 by switching technical audits to BeaconGuard?", a: "Replacing a $1,800/mo tracker scanner plus 10 hours/month of manual QA saves over $30,000 in Year 1 for a $19 one-time kit." },
-      { q: "What is included in the $59 Sovereign AI All-125-Kit bundle?", a: "Unlocking the bundle includes BeaconGuard plus 124 other self-hosted security, FinOps, and compliance kits worth $2,575 individually." },
+      { q: "What is included in the $59 Sovereign AI All-126-Kit bundle?", a: "Unlocking the bundle includes BeaconGuard plus 124 other self-hosted security, FinOps, and compliance kits worth $2,594 individually." },
       { q: "How are payments verified for the $19 kit?", a: "Submit a $19 USDC/USDT transfer on Base, Arbitrum, Polygon, Optimism, or Ethereum, or pay via PayPal/WeChat/Alipay for instant ZIP download." },
       { q: "Is there a smaller entry option than $59?", a: "Yes, the $9 Top-5 Starter Pack on Sovereign AI Hub bundles 5 flagship kits for $9." },
       { q: "Are all BeaconGuard CLI and MCP tools free to test locally?", a: "Yes. The CLI, sample scenarios, and browser UI audits run free with zero signup." },
